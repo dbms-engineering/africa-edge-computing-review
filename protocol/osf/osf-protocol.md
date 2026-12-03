@@ -4,7 +4,7 @@
 
 Scoping review protocol · SALSA framework · OSF Registration, Version 1.0
 
-**Myke Awoniran** · Oyinebiladou Omemu · Taofeeq Mukhtar Akorede · Elias Derby · DBMS Engineering Group
+**Michael Awoniran** · Oyinebiladou Omemu · Taofeeq Mukhtar Akorede · Elias Derby · DBMS Engineering Group
 
 https://dbms.engineering
 
@@ -31,7 +31,7 @@ Edge Computing in Africa: A Scoping Review of Sovereignty, Privacy, Compliance, 
 
 | Name | Role |
 |---|---|
-| Myke Awoniran | Lead reviewer and guarantor. Conception, search design, selection, charting, appraisal, synthesis, analysis and writing. |
+| Michael Awoniran | Lead reviewer and guarantor. Conception, search design, selection, charting, appraisal, synthesis, analysis and writing. |
 | Oyinebiladou Omemu | Contributor and reviewer. Selection, charting checks, appraisal, synthesis and review of the manuscript. |
 | Taofeeq Mukhtar Akorede | Contributor and reviewer. Selection, charting checks, appraisal, synthesis and review of the manuscript. |
 | Elias Derby | Contributor and reviewer. Selection, charting checks, appraisal, synthesis and review of the manuscript. |
@@ -395,7 +395,7 @@ For each research question, findings are coded and grouped into themes following
 2. Grouping codes into descriptive themes within each research question.
 3. Developing analytical themes that answer the question and link across questions.
 
-Coding is led by Myke Awoniran and checked by a second team member; themes are agreed by the whole team. Each theme is linked to every study that supports it.
+Coding is led by Michael Awoniran and checked by a second team member; themes are agreed by the whole team. Each theme is linked to every study that supports it.
 
 ## 09 Analysis
 

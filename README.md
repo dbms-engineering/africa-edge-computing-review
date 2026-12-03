@@ -1,6 +1,29 @@
-# Africa Edge Computing Review
+<p align="center">
+  <img src="figures/spark.svg" width="100%" alt="Spark, a DBMS Engineering research programme: six research questions on data sovereignty, privacy, compliance, latency, resilience and bandwidth for cloud services in Africa." />
+</p>
 
-A systematic literature review of **edge computing in Africa**: its deployments, enabling infrastructure, use cases, challenges, and open research directions.
+<h1 align="center">Africa Edge Computing Review</h1>
+
+<p align="center">
+  <em>A systematic literature review of edge computing in Africa: deployments, infrastructure, use cases, challenges and open research directions.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/review-systematic-0f4c4c?style=flat-square" alt="Systematic review" />
+  <img src="https://img.shields.io/badge/reporting-PRISMA%202020-3ee0b5?style=flat-square" alt="PRISMA 2020" />
+  <a href="protocol/"><img src="https://img.shields.io/badge/protocol-OSF-0f4c4c?style=flat-square" alt="OSF protocol" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-3ee0b5?style=flat-square" alt="CC BY 4.0" /></a>
+</p>
+
+<p align="center">
+  <a href="#objectives">Objectives</a> ·
+  <a href="#methodology">Methodology</a> ·
+  <a href="#repository-structure">Structure</a> ·
+  <a href="#workflow">Workflow</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
+
+---
 
 ## Objectives
 
